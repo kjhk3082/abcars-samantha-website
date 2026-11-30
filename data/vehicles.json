@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T02:29:26+00:00",
+  "updated": "2026-11-30T12:58:53+00:00",
   "source": "https://www.gorillamotors.co.kr",
   "vehicles": [
     {
@@ -710,35 +710,6 @@
       ]
     },
     {
-      "id": 5257,
-      "title": "2016 HYUNDAI THE NEW I30 (22소0295 )",
-      "url": "https://www.gorillamotors.co.kr/product/2016-hyundai-the-new-i30-22소0295/5257/category/51/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202610/02dde13b3165e32e34881ffde0023968.jpg",
-      "price": "$6,400",
-      "engine": "4 CYLINDER",
-      "miles": "62000",
-      "transmission": "AUTO",
-      "options": "NO ACCIDENT, ONE OWNER",
-      "category": "hyundai",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/2931b02ebfa9729428189f21b9640cef.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/d85e12818e9d8669fa69dc4bfc2afb86.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/0c69e8479f032e3ca7a655d3d9f43276.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/3169d143dbeb18a86a43e953ab9418e7.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/ad3ccf799c47793bb2f025d9d900205e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/06754cf529bc3adea0e52f116901245f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/e425b26435413aaf510d84ba554c2291.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/cee3382d51cd3c3fff7a50e00a076cd8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/895888d811998055a272133d1e6e8695.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/05b61e0e33f51e712e5fc461628e7595.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/5f20060911c82fe3f08a3b260f6ef9eb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/7ffbd9319e55400d7b6d1d1501a8e47a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/ad2d6e65ba1f4d8eba24e547bad75719.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/a9f30b4f89694c007fd31186325d57b4.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/d6f856d90b2f5a5f9640ed8c81f9a04d.jpg"
-      ]
-    },
-    {
       "id": 5256,
       "title": "2016 MINI COUNTRYMAN D ALL4(377구1636)",
       "url": "https://www.gorillamotors.co.kr/product/2016-mini-countryman-d-all4377구1636/5256/category/62/display/1/",
@@ -1114,35 +1085,6 @@
         "https://www.gorillamotors.co.kr/web/product/extra/big/202610/d27beb0a1fccf3e8924b0186b6d29be5.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202610/cc7354ecb3c9dc117153120652062faa.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202610/17b1e0b0d3d23052bfd64a9577b098f0.jpg"
-      ]
-    },
-    {
-      "id": 5236,
-      "title": "US SPEC! 2016 KIA SEDONA (36더2571)",
-      "url": "https://www.gorillamotors.co.kr/product/us-spec-2016-kia-sedona-36더2571/5236/category/52/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202610/4f3bb45c8ce5da75631b92b08bc26f14.jpg",
-      "price": "$12,700",
-      "engine": "6 CYLINDER",
-      "miles": "49000",
-      "transmission": "AUTO",
-      "options": "AUTO SLIDING DOORS,  POWER TAILGATE",
-      "category": "kia",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/67cecd369018148244d272cc729ff750.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/4389764bf6b4a232f9ddf53505b9aa25.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/7283d76b8bed8a2f0168a6d27ae4ed9e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/18917023915454337ed71330ca642a74.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/61cc6e53f10cf13fa0bc9becc3c49bac.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/830b523cf2b5e4d848c8c375f452687a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/6f647ca3caac4cd97e45d53d29a1361f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/8d6510c9b4ee92a122b336fbe8de01d7.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/d908e9fd393ef6b122e42237a11e9a1b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/867ca09d12c1effd0a223e547caec1ca.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/7a69755dcdbe52a3d49af03e58ab50b3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/bb830c26be35aa60a9dc07d030825e9f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/de3d57861be37c3bcdc124425db254f3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/89e678165e04add76eaeb357d3df4830.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/2af9baf9f33ca938228c443d67df0cb2.jpg"
       ]
     },
     {
