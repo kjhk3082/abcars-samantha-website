@@ -1,7 +1,65 @@
 {
-  "updated": "2026-12-01T05:33:07+00:00",
+  "updated": "2026-12-02T01:14:40+00:00",
   "source": "https://www.gorillamotors.co.kr",
   "vehicles": [
+    {
+      "id": 5297,
+      "title": "7 SEATER! 2011 HYUNDAI SANTAFE （22나9532）",
+      "url": "https://www.gorillamotors.co.kr/product/7-seater-2011-hyundai-santafe-（22나9532）/5297/category/51/display/1/",
+      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/8208b26452b2d002b361e39f9427425a.jpg",
+      "price": "$4,700",
+      "engine": "4 CYLINDER",
+      "miles": "48000",
+      "transmission": "AUTO",
+      "options": "ONE OWNER,  NO ACCIDENT",
+      "category": "hyundai",
+      "images": [
+        "https://www.gorillamotors.co.kr/web/product/big/202612/0307529ab22e8ec4a7011a425289df8f.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/56415116709d5ff6e1f79f2d8716c4d0.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/664147e38d5c41e81a8cc8361343bfbf.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/073edd81be0c0a3e3c2f81b15e8ebcc0.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/22352336c3a1854f4263da4ae7e4b4f3.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/61374e59e9e633088c9ee279d94d4486.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/660f1fcd1e6d6ee0561cf427fa9bcc39.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/058f446f4a0fc20dbf5295f48473e042.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/28174755b99ad053b17111935ea2e2cb.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/41fbf23d4f308610b3287b6ab30a8864.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/48d832a63ae335b4cda3b39aeff8ff14.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c4c4ec4639580f54d7cb4f63a3c3cd88.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/e3bc24dbcab5fd61f72ebf522f3b4055.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/70b785f9a45a754b1c31a147db55f278.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/56f2ee3a5c38e58c7130fb968bfec5e5.jpg"
+      ]
+    },
+    {
+      "id": 5296,
+      "title": "2013 HONDA ODYSSEY (33우9588)",
+      "url": "https://www.gorillamotors.co.kr/product/2013-honda-odyssey-33우9588/5296/category/62/display/1/",
+      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/1d05bd9e463698e32fc47d0da309574d.jpg",
+      "price": "$6,900",
+      "engine": "V6",
+      "miles": "81000",
+      "transmission": "AUTO",
+      "options": "SUNROOF / 7 SEATER AUTO SLIDING DOORS",
+      "category": "others",
+      "images": [
+        "https://www.gorillamotors.co.kr/web/product/big/202612/ef3ea65457853c9d60ea6529d303de45.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/497f96654d1ad3cb09fe8eca34606dcc.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/75aa57e9c56f7dd3f0b42870eefc3727.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/2217c7bedbbba090ab4541845b3aef15.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/2ca728e97c60bd7806eea1a7cf7eef4d.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c5ce083b0ffa66b77253821a2f1e3e0b.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/8c05fa764b20598f4e64cb25298c3296.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/a1665139c583ef7b0a3b52ca0663eefd.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/9fcfdaf15210cf335f82e3e411051a7a.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/85b73552590be4cb3c8f364f86e401c9.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/4824f053aa3795b1c31c5bffef7a74a1.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/f6b4bd245ab2f87a2bbffa52cff0e0b5.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/0718326fe5a0cf5400d364fe37b8ca20.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/067676ba46c82a6c4422f0bee933e2c0.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/bcdde893e2ed7982167622c44efaea36.jpg"
+      ]
+    },
     {
       "id": 5294,
       "title": "7SEATS! 2014 CHEVY ORLANDO(127부5535)",
@@ -27,35 +85,6 @@
         "https://www.gorillamotors.co.kr/web/product/extra/big/202611/2c76bb2f6cfe52c88173ddd421a8c4e1.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202611/856ead38ffa8dc060244d0e5bea76b1c.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202611/a29fd0ea78bafddbc985913a018a83eb.jpg"
-      ]
-    },
-    {
-      "id": 5292,
-      "title": "2010 HYUNDAI EQUUS(368모2997)",
-      "url": "https://www.gorillamotors.co.kr/product/2010-hyundai-equus368모2997/5292/category/51/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202611/008f1b9d23bbdc7ec250748e245ad894.jpg",
-      "price": "$3,900",
-      "engine": "V6",
-      "miles": "84000",
-      "transmission": "AUTO",
-      "options": "Backup cam, Dash cam, Heated seats, HI-pass",
-      "category": "hyundai",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202611/895bc925b35918c61f3ec7e97f8a5cd5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/c0166e1e113531f134f8c1ec6bf6cf8c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/b71e25e326aeb58e21885cd502858fc6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/1bf0f86b86a79644cc76219873550c2e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/921baff1fefe00ec58414c15459affd2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/5072213c9dd75fbefbef022a79ee0fb6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/55a39bb4ee6a3ac064ff9238f10a4ea3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/af9a6e6277196da343309a3a478b74f2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/ca35f445fc3aa01e04096d77e9314a11.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/0e26d7f0254c2fc36e1ca440d49a15da.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/bc6c7e35170c1888d7b8d2c6cc7ec525.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/4f1a70f0463eec2dede40ec9f365d54b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/8ee2a5365bb13c1a26b921095c2bde03.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/f351120db4b358cd6cb923bb71ebf45d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/13f5fa774724d44befb1be1b5354b449.jpg"
       ]
     },
     {
@@ -2193,33 +2222,6 @@
         "https://www.gorillamotors.co.kr/web/product/extra/big/202609/2716cd045ca57213f79920ca6c0a3951.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202609/705d44c6b1b7750946ae636395ed21f5.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202609/52478e7ee9c74f9e6fcfc65cebb4a0cc.jpg"
-      ]
-    },
-    {
-      "id": 5122,
-      "title": "2013 HONDA ODYSSEY( 33우9588)",
-      "url": "https://www.gorillamotors.co.kr/product/2013-honda-odyssey-33우9588/5122/category/62/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202608/a85e30f6404ad2668846890184ec6a92.jpg",
-      "price": "$7,900",
-      "engine": "V6",
-      "miles": "81000",
-      "transmission": "AUTO",
-      "options": "AUTO SLIDING DOORS, POWER TAILGATE, ISO FIX, BACK UP CAMERA, ALL NEW TIRES",
-      "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202608/c7812883995d80ac1d19ad2b379330b8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/10957cdce74c7a6af45dffc24d3dc6d5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/8daa5e37e533bf74b31e5158e997b130.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/d9c7cb768ce18afa0f16dd66c960aa19.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/ba5af8744b82b4bca094802ccf48d859.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/97452bce2f3fafb18dcc23e8f5d1288c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/44ddd5c6828d6e3ee204a725e22985d3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/599feda11eea1fa5bd915732f129df19.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/5e0b5344377852b3ed581364e5fe8719.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/f98276002a2fdf01e6c1c76a02d96597.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/7f730e427f467b0b3db25bd084374a36.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/e12c8c5a24c74aa66809f6d90dbd8af5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/5cc8ada1d85208f02ff39315f9cd47e3.jpg"
       ]
     },
     {
