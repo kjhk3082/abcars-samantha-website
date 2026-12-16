@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-15T15:18:04+00:00",
+  "updated": "2026-12-16T08:25:23+00:00",
   "source": "https://www.gorillamotors.co.kr",
   "vehicles": [
+    {
+      "id": 5314,
+      "title": "LOW MILES! 2007 RENAULT SM5(33무3220)",
+      "url": "https://www.gorillamotors.co.kr/product/low-miles-2007-renault-sm533무3220/5314/category/55/display/1/",
+      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/d2c5a4a83e2bc3896d714d50246eddef.jpg",
+      "price": "$2,200",
+      "engine": "4 CYLINDER",
+      "miles": "45000",
+      "transmission": "AUTO",
+      "options": "Backup cam, Heated seats",
+      "category": "renault-samsung",
+      "images": [
+        "https://www.gorillamotors.co.kr/web/product/big/202612/4c5e78f8c95e67401eaf235f14c33144.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/adae692d638d51a2e348b854e03586df.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/0f3fbba0870e141cc74f9ffbbc12bc13.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c2df8fbc4bd4ddbe5d141ce6c902e8a5.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/50b944fab53c78bbfda5115d1fa50493.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/99094983b4eedda9fc806601949f6d1c.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/ccbcc3f364236da11e170d72a69437b2.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/5e6209fad1754c07e9c0d5a6312618dd.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/13e9332567113fc1f179e62165dd6735.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/fc9985cc4b08e373f98d48ff649f719d.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/0d8cfb2c8d3ae4a8b6c6c52403d5186d.jpg"
+      ]
+    },
+    {
+      "id": 5313,
+      "title": "11SEATS! 2013 KIA CARNIVAL(79보2890)",
+      "url": "https://www.gorillamotors.co.kr/product/11seats-2013-kia-carnival79보2890/5313/category/52/display/1/",
+      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/46ba8ce6463a0f20cd69378e69aeddb6.jpg",
+      "price": "$3,900",
+      "engine": "4 CYLINDER",
+      "miles": "95000",
+      "transmission": "AUTO",
+      "options": "Backup cam, Dash cam, Heated seats, Sunroof, HI-pass, Auto-sliding door",
+      "category": "kia",
+      "images": [
+        "https://www.gorillamotors.co.kr/web/product/big/202612/035df627fa0c9e10565ca3061ba11308.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/4a5a5e1b37d8fdf16180c6d7ca259c66.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/befbb0fc6f953542fcf52ccded2bf3d0.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/63434fa5a1d6be0563aaddb65b3dd5a7.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/fbd1bab4495fc793f680c8d3ec872bb0.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/fc0b4989daf7bbb2cf13042b021b6a67.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/83ed250c94d968f83c9ea325cdde6045.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/a40fd7103d915962b200e5708de347dc.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/0ed210d9c884e5e753609a91ddb28cd1.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/4089f053075f1ce79eadd3917b8ec37c.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/7a0611a41337194b2740dead5c6e5af8.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/f7be388ce83651219d95a5a50890cca6.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c2a223873ba6c8264994fbcfaf7ecbee.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/2a6467e8b97c6a396b4c0e83a4f8f927.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/a9b1e85c6f04b734311e40c65c9c7b6b.jpg"
+      ]
+    },
     {
       "id": 5312,
       "title": "2012 HYUNDAI SONATA HYBRID (24구3047)",
