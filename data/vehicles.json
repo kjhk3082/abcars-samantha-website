@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:19:48+00:00",
+  "updated": "2026-12-17T01:45:13+00:00",
   "source": "https://www.gorillamotors.co.kr",
   "vehicles": [
     {
@@ -13,19 +13,7 @@
       "transmission": "AUTO",
       "options": "Backup cam, Heated seats",
       "category": "renault-samsung",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202612/4c5e78f8c95e67401eaf235f14c33144.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/adae692d638d51a2e348b854e03586df.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/0f3fbba0870e141cc74f9ffbbc12bc13.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c2df8fbc4bd4ddbe5d141ce6c902e8a5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/50b944fab53c78bbfda5115d1fa50493.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/99094983b4eedda9fc806601949f6d1c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/ccbcc3f364236da11e170d72a69437b2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/5e6209fad1754c07e9c0d5a6312618dd.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/13e9332567113fc1f179e62165dd6735.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/fc9985cc4b08e373f98d48ff649f719d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/0d8cfb2c8d3ae4a8b6c6c52403d5186d.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5313,
@@ -255,23 +243,7 @@
       "transmission": "AUTO",
       "options": "SUNROOF,  POWER TAILGATE",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202612/a33c1acbcd512ba28848081a1f04eb39.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/10da8e5ba959153c7d2eb0383c238a78.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/5cb1aef7b1be5691e5f0be011ca99925.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/fcd7af8da5ff8aa40aea054539abdbb5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/16b61a8e1f1e8832aea6e851addcd1f7.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/55ccd095624a5a6d0eda21c79780aae7.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/3aa6db35733d89a9a7393c73e085149a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/87f530c2e06ddf9432fd146d34a30be8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c9e3b85f80afda153a7f1cede63559a8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/9ee3462f5e5752ca478fd1b7103f048f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/4cfd63a2a1039fa42b29f11ff76aaaac.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/ff109e76a35bcc8b59adb3fae54d4518.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/f73230491c160359d1eef54f8f54c83e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/239d03dc1a23dcf92d27e711de7b9209.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/8bfaffd42e36f8af4ef23c09b12d0978.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5302,
@@ -369,22 +341,7 @@
       "transmission": "AUTO",
       "options": "HALF TOP / CRUISE CONTROL",
       "category": "ssangyong",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202612/3271b9e651b2c9a8c9ec902ad4032e8f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/16dcd09eb0002227393620b66bf891f0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/93c7b47aa07275a0effc7e31f2d53cdc.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/0dae180c7a385de4f21c4e03221c7c90.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/17da1e2c6f4ca3d4de598a9a1ba6a1b6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/f60baa8109816cc15fff847178734be6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/bbed97cea5b2a66a3e0ab0c6b483d301.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/b18eee42c24a9a70af3e1f42a428e3bf.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/846fb7d2f26b5f2a53d41dc0a4ee98cc.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/92d86cda5480656fde834b22dd0d0725.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/6328e0cb8b082cd2d8e7d157171adc38.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/7f52fb75bd50ef55f2157f189e53450c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/4088ae822c6a9dee4cebbd802b21be4e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/d584e92e5aa591fdc22d1af869e21b58.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5297,
@@ -426,23 +383,7 @@
       "transmission": "AUTO",
       "options": "SUNROOF / 7 SEATER AUTO SLIDING DOORS",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202612/ef3ea65457853c9d60ea6529d303de45.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/497f96654d1ad3cb09fe8eca34606dcc.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/75aa57e9c56f7dd3f0b42870eefc3727.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/2217c7bedbbba090ab4541845b3aef15.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/2ca728e97c60bd7806eea1a7cf7eef4d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c5ce083b0ffa66b77253821a2f1e3e0b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/8c05fa764b20598f4e64cb25298c3296.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/a1665139c583ef7b0a3b52ca0663eefd.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/9fcfdaf15210cf335f82e3e411051a7a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/85b73552590be4cb3c8f364f86e401c9.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/4824f053aa3795b1c31c5bffef7a74a1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/f6b4bd245ab2f87a2bbffa52cff0e0b5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/0718326fe5a0cf5400d364fe37b8ca20.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/067676ba46c82a6c4422f0bee933e2c0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/bcdde893e2ed7982167622c44efaea36.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5294,
@@ -645,23 +586,7 @@
       "transmission": "AUTO",
       "options": "Backup cam, Dash cam, Heated seats, Sunroof, HI-pass",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202611/be6146ff2ebbab8904a4b6f0a17edffc.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/dbed02f47739173dba504afb76d9043b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/43fd7896ff872ba4a7dd1882c0f11cd5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/b2d61f3be15aed860e5f8b61daa813b9.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/f23149351ca74dbd1b06d3d6c95547c4.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/b676a0c10805c82d17b96ee5538f7a2e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/d8564368020fb46ae5c748004bbb9f91.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/2855f56305585182d18d9890dc93c46c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/bd6341ed35918f5855cde3c6ff4dfaf3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/e2367c8276ecbfe493096aa9b75d1a90.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/908b2866b94bc5b014bc85b662a05d92.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/00a56428a8adc96aaa87899dbbb78244.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/d692f0742b51c25fdc89a9059279edd7.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/327d7441c193295be38b05cd9309d134.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/6e3a8571dc192c8f4ddf0e6712555500.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5280,
@@ -674,20 +599,7 @@
       "transmission": "AUTO",
       "options": "Dash cam, Heated seats",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202611/435ab39b6c4502fe44c47ae54fb634e2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/a8b47ea9b867a016c062ceb85f708ac9.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/abc6e0822f3bab01eee815b9426cbc79.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/4471ffb2545c35de3574b6f2891f1ae3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/33620a62db04c17260866b5cd54f678d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/b01b303e272590ec9ce692596a2f015d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/aa78c049d1af1c8a406817643a50b66e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/2f50198edabaea48c5840d87ab634ec8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/9f304f4a136ae827b1dc777da52accb1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/bdf3995f5205b2d96ce56841ba733ec0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/9e74dcf90348637a17abd6a15ac1f882.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/522fe023d7720728b9aae263cb999065.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5278,
@@ -825,31 +737,6 @@
       ]
     },
     {
-      "id": 5272,
-      "title": "2010 HYUNDAI TUCSON IX(171우2951)",
-      "url": "https://www.gorillamotors.co.kr/product/2010-hyundai-tucson-ix171우2951/5272/category/51/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202611/e31a79a3116eb4f482db3b3d33271101.jpg",
-      "price": "$3,900",
-      "engine": "V4",
-      "miles": "80000",
-      "transmission": "AUTO",
-      "options": "BACK UP CAMERA, ISO FIX, BLUETOOTH, HI PASS, HEATED SEATS & MORE",
-      "category": "hyundai",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202611/c79a5e052874bda53624ac97a2389066.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/4b2f6cf77a6cc65c47ce6a0cdae94602.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/bb8e9d0e2e4c2a05a5a6b512d7b0282c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/a2a043748715a3aaaeed1049613ff9b1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/66f91cad433c9e49f9700189e92f1e19.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/d2ba5fd4248c04d5b055f3f305a1bc1b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/ca1d48740c25118113ac669c9443a17c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/8b630a7b870f5bc9c0fef93fc9153662.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/cd25e9543515ae8d19bef27f24b2ee68.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/040639563b25261d9ad9f2c83794e348.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/1fdb7869a831189708d2f15c3bbbae30.jpg"
-      ]
-    },
-    {
       "id": 5271,
       "title": "9 SEATS! 2016 KIA CARNIVAL(43우0830)",
       "url": "https://www.gorillamotors.co.kr/product/9-seats-2016-kia-carnival43우0830/5271/category/52/display/1/",
@@ -889,20 +776,7 @@
       "transmission": "AUTO",
       "options": "Backup cam, Heated seats",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202611/fd33402b006ec4eeed3c8bbbc57085b9.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/4342f94e98c0ab95fd18fe98cd3fa16a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/0ea695731113c3bb84c16588fac5ef78.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/556b2f88254c6bf56784efaba3ac02d9.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/361d1c257138303da32a3f51e00b5fdc.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/91c3788d74e5479641359921102aa7f6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/aa2c61e7362fc2f801b15dcdc1724083.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/afa69889d52ff8e65dd745caf67659ca.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/6a75b02216e6021bf628c59c1386c18c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/af5751859e82473cba8e70a17918b909.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/c55e3207a5643407aa0a4fc51241c8cd.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/784d98b909daec55a03ed03b04fe19ef.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5267,
@@ -1053,22 +927,7 @@
       "transmission": "AUTO",
       "options": "Backup cam, Dash cam, Android/Carplay, Heated seats, Sunroof",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/e78f22251ea7d51e5291ff2fdc5a8bb1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/dd540e4a126e0967ea118316a768245d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/2cf9452ef22ecbb1351d458eb81d9f5e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/16cf9e473f517a01a0683da213b256be.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/8787f6bbaf4a979ba02c83c7d7a2d5e1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/cf622811a74b87dbe45903a9dade5fea.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/2e04cb5510fc278e507bb8ca65f0ad7b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/0f0b2423e4bf42cb78076d47ea254886.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/2c4a2db0f059a8edf39d550493c6a2f9.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/ca42122ba9f8c4990bf6ad6a359bf177.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/d25ba10e874016bf19ec1b181de09c89.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/930d2b4606e090947f3c2b498e658716.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/5341778ba309f050cb63c3fb0e35a790.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/866e42a419a0a93b4a994c60420589a7.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5254,
@@ -1325,21 +1184,7 @@
       "transmission": "AUTO",
       "options": "LIKE NEW CONDITION / MANUFACTUR'S WARRANTY",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/56f0a18256b45075349c36d1d9000756.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/7bfd9ea4245e8ae1e3f3614278b11b87.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/8548cc0c38e740f755ee2697c9325f02.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/c5be3ae743dc0f4805258519d1eef55f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/dbccbd442c89a35fef67d271ab102fd6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/b96e4f9a2105c87eb43cfd15432797fa.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/9254d2f3cba5f30e9c1f3334d13ae8d3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/d6ac59ab5bba2428eaf5e41c67c11a06.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/6502dc05057bccc76362570da58f5ade.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/faa3940ec97b3026207c71d2d544715e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/629b8ea89424e4d01760e263041486bf.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/aaa6e32a75fd9a7c129338becf03477c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/3a5642d257ed02abe4a46958b3efcc9e.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5239,
@@ -1381,19 +1226,7 @@
       "transmission": "AUTO",
       "options": "BACK UP CAMERA / BACK UP SENSORS",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/e8ea59ecd4291937a9730f7ea1d236c6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/5821bbeae495de71ef3879f7075dba1b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/1f3cdf257a71ef56ad3b15cb5ff46108.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/346355b320fbf0e920517c05d92ee417.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/a62c232b7c466192ac44a65effe283c3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/96e2c66655ec6089bb855350250b18eb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/3bb470ed02fe804d48c4b9de7f9bc6ff.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/7f4aa34862bbe8e29aadd41d0f08ec14.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/95092c8fa5fa48e92aad5566e0c2081f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/8d5520c2bb672faadae510e374e015f6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/6e528bc2bcbf862753bb095364bae9c9.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5237,
@@ -1406,19 +1239,7 @@
       "transmission": "AUTO",
       "options": "ANDROID AUTO / APPLE CARPLAY",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/40226607e019b0fa210cc435b969aadd.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/103f9c875dcb0d05161d5b3367e847ce.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/def27c5fa8e4f65c0fa8dc7f10e216b8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/7b592f251eebfe056244b26ddd0dd0f5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/4bb523675a9f14b63126c01cdbca956f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/bd2e5d84bcf5004b3dc6e9327ffb3276.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/4f79c4ab1aa771d55f53884a94ca1c22.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/ab04b29a5298a3a5361b0885dc5ec7cb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/d27beb0a1fccf3e8924b0186b6d29be5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/cc7354ecb3c9dc117153120652062faa.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/17b1e0b0d3d23052bfd64a9577b098f0.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5235,
@@ -1460,22 +1281,7 @@
       "transmission": "AUTO",
       "options": "DASHBOARD CAMERAS,HIPASS",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202612/7cf842a3f1240cc4a254ed0f9e74081b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/feeb4ae6b05846d3faaf255bfaa95ffa.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/7be82ff4d53f1792429eb77c787a145a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/6f5c43e024c02bd3734a0f0a2936c796.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/0ee6e7ef82d358afb0d49d1afaae87cd.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/ff7d734701c781a15573d82c88e9909c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/81fd489797586b581d03c3d5c02ceeae.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/d690562128fe2b6427bf13e4166b358e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/54f6894f7a0678e5b9cd767466e0156e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/43985e1daa6906918419312166893ff8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/eefb365a4eb22ce21f6d5330701b3f21.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/376aeb4f047edeb05a6fa69b3092d747.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/c9930839cc1231b958b750cef480fe46.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/579ee961b08c209ad753fc37ecd813a7.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5233,
@@ -1574,23 +1380,7 @@
       "transmission": "AUTO",
       "options": "Backup cam, Dash cam, Heated seats, Sunroof, 4WD, Auto-tailgate",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/c6952211c980b8e8d5e6ae61a37d64bf.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/1c358f7d5ec3157874ab88640210505b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/72b519f4e428c7c93c102af8941f984b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/b6d3f90c2717464722943660246aaf7b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/4a818ea80ca8ef92632281ee418d115b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/f9264efb9377532f167632f611844bec.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/fd15fbb7b02bcfecce88d6c866da923c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/0563c5f68a56a379b4beb51c0b894287.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/e31931b8c31890c638856c663bdf3bf5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/07ffdd6361eaad0ec09c0f3f2251e035.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/ea80709b1912eec80e41e5f07727da8b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/deae11173498710ef2a2685c089da765.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/fb6e2de4fecfcc2d0751e6ed78514f7f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/a925362cde112b66fa53935ace3ebc69.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/b4cd4a0a2996b4bcc7369f559544d68b.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5223,
@@ -1631,21 +1421,7 @@
       "transmission": "AUTO",
       "options": "Backup cam, Dash cam, Heated/Cooling seats, Sunroof",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/669e0e72ea659f63dbf2a32116aa9b37.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/26571acbd86155394efd20b706b8825a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/5e81978773e667473ea4c6aff931516a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/0b354124ae74d78ee66ae0b7236a9d0c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/5f22d31a8958322904ad5070aa0df235.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/6b019dd3844e656f469773276bf9393a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/22ddd30ac5305f5cb591040e51c6a5f3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/b46c9bc17ca9a02b393de964eb824f2c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/41c1189c6d5e311f997369a0cf42aa83.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/f014af2c6bc14674c4260698eb94e709.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/a5c64c02ad2f15a80b50129e6e293612.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/a2905469a410b8a8d7c03d8f494dd021.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/159f250f44e8a14f1c64051b606d19d5.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5218,
@@ -1682,23 +1458,7 @@
       "transmission": "AUTO",
       "options": "",
       "category": "renault-samsung",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/1175d1312687fa95a95daf9a880e76b7.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/3f99b42b79e6eabf629284ba512289e5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/7cd0874ed38f0076872e8a8e56a98733.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/3b8a664252ebc9b02827006a5001fbfa.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/338add4281aaf4e48d838a5d3d2892b4.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/8f0a5fe1cdbae711d5ab03c5f89cbc7e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/104b57d9cf6b2fa27740a2a4dc87e519.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/86e1d75873ebf970ab39320b036b55c0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/291c4ae79194321c8d76070d16d5ec9d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/bf9e1487bfa37fbd15a95e18acbf56c2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/89a3eb4e5c219c148b7b60f5595dcee1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/a4b847a3ef8b6d992371e7a2bc2a4f7e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/83e03cb1c1314d0d09d8aa9de084cbdc.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/46b84e7a414c8bda0e1b7a6b9d49aefb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/f209c7acccdcb3db38dba4c23fe0f83e.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5212,
@@ -1738,20 +1498,7 @@
       "transmission": "AUTO",
       "options": "Heated seats, Sunroof",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/c7ee8ffaef19d182e162daba4bed5f01.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/d88bd8368a8c2e2a9728a985a302eb99.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/95a7479cffbee660a9fcfd96a358cc73.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/3fb6c9f16e0249aeb2cec58e87c4168d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/79199afa04f55ba1a3304c3d42585e47.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/f4f1a4d262ad0a95cb067cbceee74bcf.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/27809842e00891915467f641bcd162e1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/4f5bbbab8ad62adb77ea97588003e65b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/a4b8be89218848e8f77be04ef4bbd3a5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/9b305cffa8b2f063a9cec9d39a7f675e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/e12cb9ddfef19ef361fe325afd62a3e7.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/b17af4884fb9e954ad01a0f31ef4e930.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5206,
@@ -2112,19 +1859,7 @@
       "transmission": "AUTO",
       "options": "BACK UP CAMERA, CLEAN CARFAX, EXTRA CLEAN",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202609/2ae89a3a594ce0649655d9656e9f3658.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/2331b9cb5185e421ff61e5c00317106a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/0b424be37b391903446a5cb35755a442.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/5583ac40d80f2ed635a7e6aeb4d30369.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/e742621c9750ddab03d000604bc3e05e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/7161ee8f46c99feec839201e6eb1377e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/21faa11bf4da70360bbdaae61073555e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/277aa7e107db138bbbe5529fd9297c16.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/ff8e85370d07ea8a56c467c617ede6d2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/3b4a232c88a2b99ea33e07d1fec9fd79.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/0209863169f58115b18bf517872eb48e.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5165,
@@ -2242,22 +1977,7 @@
       "transmission": "AUTO",
       "options": "EPB / HUD / POCAL SPEAKER",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202609/b657265ddcd836e59f6c4ad09cde3970.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/af6aa8c63042b297933f6aa70c250c2c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/14fb04a829870c7c59bc6779ac90b4a9.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/be67afb0979a054af9a808bdeb660c8b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/2f320924c8e769fc22dc300077da3eb2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/94abe3fa303675a7096bd6036dc33f3b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/aaa5d68bcf828941c4bca0583a7d6c78.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/6494125da0ee36b1f25b6ed82d36cab9.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/278c42700fa86956dc48ce7f27a18473.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/b61fc4c8b79b28409b285c4218264f80.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/6cdff27baa11d82acb1b6d83c2ac0463.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/f67ad33b05d717f93de7ed2816f4d3ac.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/bb75c99fb9bc50a87d9733c0682e0498.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/d90ad12de5f70efef42ab4baf16e8411.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5154,
@@ -2270,22 +1990,7 @@
       "transmission": "AUTO",
       "options": "NO ACCIDENT / SMARKT KEYS / 2KEYS",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202609/6811bce1c8f0fab982c84699d4eed46f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/30d8f9a5d9c79b3f1fcdf75d9710a861.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/a30648f3588b28fc136fd044f1818ab5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/af8c1eb65e2f114dcbfe7aa42a698a21.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/754c3c9bfaba23d1c8780b83d86043d9.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/69f386c422357d542f2a6ff2b85cea51.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/cf7469414330d529f1bd34349dc659d5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/6c5cff76c8ac8080af8413b66ebd9455.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/c68b973d5c4575b37b54cef1a19550d3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/029288e10ebb34e5698fb825e800a83d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/3f29441552a8e9d5097db29e4076a5a4.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/8b9699e083c5a395fdcbbefa292922da.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/214bf01d5d319c23f58af9b6a46cdc28.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/0db58a1689d26822bc892a03d75f9b65.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5151,
@@ -2298,19 +2003,7 @@
       "transmission": "AUTO",
       "options": "Heated seats, HI-pass",
       "category": "chevrolet",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202609/8aa7463f80c6a244ab1dd79791053d88.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/5468ef2ed7749e9a4bbf81628648120b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/314e35f6fcd2d6f9c4bcd3317eb2f6c1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/1235257efb915836e1d5355952489e7b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/fec2c1fccbfd7383a24fcdd9467ee1b1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/38e76b8b43a818c03cd155d7176ecbf5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/0fcfecb0143dd8de747d74fa135d1ba8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/5a0fa173a58c981d0e7e362872906c85.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/e7890c3fdc86811a1a225a9f9037f881.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/253d7962ff069844ac95185a2f4545e3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/44ffd53a1304588ea85fe6e4c77b87b7.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5148,
@@ -2376,19 +2069,7 @@
       "transmission": "AUTO",
       "options": "SUNROOF, US SPEC, ISO FIX, PARKING SENSORS, EXTRA CLEAN",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202609/3c588543f63b719b07732043dbd03481.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/d8c4b001f7d70ed90bc471b6cae7b1af.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/e99236891240267e5b87c8ac65f030fb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/29777f3b345be6d4a9191b15d2c9dd9d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/2c30bb00edf0d0d4f7a5047abcc996f3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/a48b06b30109c3941b73a0564d9fcacc.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/5b8453397a87abcdfc8ad25a774720ab.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/5e46a1a5759d6a0c0c152dfeb626e8bc.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/b2f496a9bf1881f34446a8ae1c044e72.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/d830b553e6f85c2b9bac3458eff70d15.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/57954b9483d98d2742ca9e2ead77e831.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5128,
@@ -2427,23 +2108,7 @@
       "transmission": "AUTO",
       "options": "Backup cam, Dash cam, Heated/Cooling seats, Sunroof, HI-pass, 4WD, 7seats",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202609/c6b15e85d66b9ca92451634cad26b403.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/49c0cff702884b05ab35f5915bd55fed.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/7723ac2c94e8ad7d88f057673cf81d10.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/0024f6b15d84aa2d86821e83e4d684d5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/1cfdd16b3c9cdf5cf4259fdb736ccd56.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/67e5b2476f4ca7b53f9d0832c998c623.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/e4622940e057ec4e4e431b70b7d7c57e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/32627a9d99777c3d3ba032e973e6d025.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/a0df40d51ffd7988a9b7e5bc12295c08.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/f65c8a9f7180ba04a72eeea15fe92b7c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/3a03d0e6b195fdba21b198e75f3c3ba7.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/d396bf71ab1e441a30ab50a67b9f7019.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/2716cd045ca57213f79920ca6c0a3951.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/705d44c6b1b7750946ae636395ed21f5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/52478e7ee9c74f9e6fcfc65cebb4a0cc.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5121,
@@ -2512,22 +2177,7 @@
       "transmission": "AUTO",
       "options": "Backup cam, Dash cam, Heated seats, HI-pass",
       "category": "renault-samsung",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202608/47b37dbbed1e9726f5d3626a63fc8b4d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/c7e0dc92e1444be33756c214e7b50667.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/f6b95f2c6f19cda204320d9b18be9741.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/c249f9018852b5cd1236bc592ca8cef2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/53bdcc0400951c08202ad166e1b80e81.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/28f131bef686fb2b19741b8cd2d501c4.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/8ae0abdb80f9291956c63c8ca10975e7.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/9f61267d68f2ade6b2dbfe399c663d36.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/9dfc0469edf613f07ffd0de67078d255.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/41fddb9744c7ddf5072740209438fa22.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/91a6a7419c8252cadf1e39c6613c0b05.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/52750034f7a276a58d7c08e912fe82f6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/822b776102198d5b166b4dacbe0fd74e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/c9c63a44720aa8b66faf3cc9ce8f6fc2.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5116,
@@ -2598,19 +2248,7 @@
       "transmission": "AUTO",
       "options": "Dash cam, Heated seats",
       "category": "chevrolet",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202608/d193ee72dd42743a5bb17c6566c33ccf.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/0c852a699df3c96cbf3d28ee22f0aaa1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/6fba2314ae42d1a6f52c375bc913fe7c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/a229fa8fc2353876b9d9141ca5e8ca7c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/4ca54c75fc45c8c0cab328f47dd08beb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/0fae3c88392be7009d689072a6451f96.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/512c9596369c2bb5369031824289308e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/8d155f1dc321a9029bd0f0360ac02826.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/5ea458a45f85557b0037a6314fde3291.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/373495c8bb3fdd723e97fb426e7ac1f6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/4f633b7bcc026e12f331a1d434166223.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5096,
@@ -2700,20 +2338,7 @@
       "transmission": "AUTO",
       "options": "PANORAMIC SUNROOF, BACK UP CAMERA, BLUETOOTH, PUSH BUTTON START & MORE",
       "category": "renault-samsung",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202608/4bc31dbeb8d9e71956b2011f6c35a6b4.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/cbeeafe86a8677328aed22b8a77b3f3a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/e65de19904035ed248ba1b85ac675fa9.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/7ea4a97d43ff0697a3d69a1bb724d80a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/672047b201a61197df7787eb365e2d87.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/08bd0b438f8f174c3dd6350ac618f9fb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/ab15e61f6f3fa99c3fca0da1cce5b56d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/fdf2ba209562d4a5dff8a592c90c9982.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/bf954dfb0e02ae04329403a35eee4780.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/ca0c6690afd93c023f469c4bd0f87937.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/c46fd3fbe2dd8a8535cde18493326bef.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202608/28445d62205f9af098e3369eed2b2ea4.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5063,
@@ -2751,19 +2376,7 @@
       "transmission": "AUTO",
       "options": "",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202607/0c3fb4c03838dc8562c28525839ffe76.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/902eb2a219e9ba45cfd54794c3d6c924.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/b9d2b134591d1ab93b3ce5c3e39ee5bb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/e397c5154fdd74278b02410abb0553c7.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/419b9e2be4eb11269161ca0df18b974f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/255028ad5e0848f1ff99bf31784dfc9b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/f5c0fa12aaf9e361bc1e80c2f67739bf.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/14e37e3d69657dd45d5e52f6d2fa8544.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/a947f6f61c336f0861b4b3e133598a2e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/2f62c9989aea7f35fa32d86c903028b1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/5d9372dc935ec7327577fcbaa8c537ee.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5044,
@@ -2776,22 +2389,7 @@
       "transmission": "AUTO",
       "options": "NO ACCIDENT / SUNROOF BLUETOOTH",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202609/61cab7bff7b69c08b0600c492b64c069.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202609/5e106182e5eecd4830683c8e48dd7ebf.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/64b20acd8b0b1d494f49fc030fe823c6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/ecb996106c223ca84b4f9aa0983cd233.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/a5082a2bd41e8cc43b2a3ae657239769.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/ace6ea22e26f3e6de41e1c0a4df9a059.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/4d6d1d7be5b60df36f5899e69e94cd72.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/c7df4e41f44679aaff648dd794da67a9.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/8c1bb2b616b04985245bcebf5d5049df.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/b7f8cc939d53df4abc4af5b00fffa1ad.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/b31b6339a1eee804bfaa61df6f580ea1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/1e3706f4047cb1f83ce1e325ce675e1d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/91132cf1d137a91ef8a65d04a414e0ef.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/3205290c929f6ae37d7a6e358a453931.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5043,
@@ -2804,18 +2402,7 @@
       "transmission": "AUTO",
       "options": "ADAPTIVE CRUISE CONTROL, LANE KEEPING, COLLISION ALERT, BLIND SPOT, & MORE LIMITED EDITION",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202607/e6215fb10ec97e93e85411043f1fed29.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/b442c22ed5c7f8e6fe5c1ca514741220.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/c2db0bfae469c4ec97a7ff4a98f399b9.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/c0d82bb6104cfc300f8c83f323143f76.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/bd19e9f49b0f516c03010548611304af.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/1c7917511b4f8b84505b1161366fa933.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/30fd43ea7c2e9b5b297ef061ed43b03a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/2c592460089125e5df9bb77a1d060392.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/3db0ff7fd6f4c9e779d8d0f1d3b41eef.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/2380effddeaa41572a73ece79c138c0a.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5041,
@@ -2828,22 +2415,7 @@
       "transmission": "MANUAL",
       "options": "Backup cam",
       "category": "chevrolet",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202611/9a1a0765dd7d12bb1586ffdec61ec5a7.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/c159af6bf5f60e0cf900e4920b7982d6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/408f082df648768ca709042c6b50a32c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/bf6ce9f5c4a75770fe6a8e9fc46fb800.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/3dfb64c2f26cc6b4b95d42b069d4d961.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/8a3bde8b327da5d546b2b1ea7a6cd92f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/810e1097c3fa5e8621dc4000684dedb0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/46df6b55314db2341073f7afaff6fd47.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/75f50e6d11abda10a03844fc55bed478.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/1b18a1650bf1153045ab44ba34f5f4b3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/07af85f78f21740f75fbc726374ec291.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/7faaa71f76e80c132cd9124bbbeca8c3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/fa1b72f21ea16e60b8f025d4b8a08e56.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/c8371363ee8b06876d60e2d6589ad58a.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5040,
@@ -2881,22 +2453,7 @@
       "transmission": "AUTO",
       "options": "SMART KEY/ BOSS AUIDO /BACK UP CAMERA",
       "category": "renault-samsung",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202607/f11d2f7a9c8e14e1b7227362aebd570c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/fab5cb993e4657a28550c8048c621a0b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/15dbaae8bdefccb39c2d4f6a42c40ba4.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/80c4cad821cf0461c52571d688274c59.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/14394e9654f83bd330963552be192455.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/85e56e6e0a2f075ff875bea4b22ae425.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/692de474245dfaadc43a2f0e1d1c0a78.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/c0e69d9d7426d35319e571b037de47ab.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/714b759c48f766213502af4d1df00b46.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/3a451e23d80d96410a58646274986004.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/f6024454014358469f91af2fda4d5e44.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/11789a6cfcc68dcb6077de7cb9b3183c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/591c5cb5d03ac0eca5351e29d3394d2b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/01db0cb632249eadc26cf62a4172f72e.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5032,
@@ -2936,22 +2493,7 @@
       "transmission": "AUTO",
       "options": "NO ACCIDENT,AUTO SLIDING DOORS,SUNROOF",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202611/091f33fc46c5636062d43607491f1d2d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/69574122200ccb9e0187a325dd7eb8ec.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/22e76a971eec19e87eabf80c9085a0c0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/17a8f4e87099ef68c054f2537e6a3626.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/070183a819dc0de2def71d070965fc57.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/d440dc8d1cb92c6b91ff8c65e7d8b2e6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/615e6ca49d50c9bfb1a09296c8d0c4c1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/e268b309e103ed5ba885670a9748b5a0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/4e6603a9eea84d0813da6bf6bfe7cbc0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/0c430538e092e36367067f5260ec1e67.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/6b14153253aaee4141d91752d5150171.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/74e73dcf2a61401994a09fa927a95854.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/7fdfd913c81476aa47b4f50b3c7a8ae2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/512787fb6199ea660a0a45aad801386c.jpg"
-      ]
+      "images": []
     },
     {
       "id": 5003,
@@ -2991,22 +2533,7 @@
       "transmission": "AUTO",
       "options": "Backup/Dash cam, Heated/Cooling seats, Sunroof",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202607/997950f9df6d1d933b13369574785987.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/515efea329c477c53b40fbac3e57e238.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/57bf112c919ffbf2304b33e83e2ead04.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/c8b145409af0df6ab516249f3ccb4f9b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/e760cd1e72a8ccea6155e3a353acbab5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/c00caa91204fde3bb904f251d7e24117.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/a0fe645108d5c79951adcf7605a144df.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/8eb2fb6f426f4edf7ce55d0788f6e320.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/0d2db57ab247a159b4c58f4f2ecbb0fd.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/37b26e533f1628645ff534f718f0dac0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/9e9db3cfadae43f713687ea0fec5ac42.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/57d7db838bbcaed596ceaa919f7c2526.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/aa6ac8f9ddf9922a5a0028a015128370.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/cf9e0733c7acb693505d8501da1942f8.jpg"
-      ]
+      "images": []
     },
     {
       "id": 4972,
@@ -3019,21 +2546,7 @@
       "transmission": "AUTO",
       "options": "Backup cam, Heated seats, HI-pass",
       "category": "chevrolet",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202606/888b6af2c3f4b1f45a60d10755973180.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/f014928e456969238640e2239becc2b0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/1721a9c2c64228a074f3dd07eb5aa3b0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/a1b46a370884db5628f380e16ce28450.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/e1cb33c5d9a8cb786411845ef22761e4.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/1e21c373202aff3a45c2abd976a2e02d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/821de55b54f6d0383ab3c51818e7af81.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/8214893acdf416de5a18db36b57247a2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/18d42e31b312b1a6f823fa3a2801fa11.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/3e4f2ee7cd79d2ed05de9b5d0b4b357d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/052521075ad250340dc4e7392963c178.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/1aaddb288fd6e8545c3e86ea033013da.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/45c66892fc412b3bbd9b1a89039c771c.jpg"
-      ]
+      "images": []
     },
     {
       "id": 4937,
@@ -3046,21 +2559,7 @@
       "transmission": "AUTO",
       "options": "PUSH BUTTON START ,BACK UP CAMERA ,7 SEATER",
       "category": "chevrolet",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202611/25129a0dbd7e1d202614042d2ae77c96.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/4dd6038cbef58bd1db238b91374a93f1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/66918d46a17d6ce6ccf478b0ca981828.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/21ce939322154c822c157fb6e978f109.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/25c8cc3b04099134c8ec1cd5d6acd9a0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/84a9ff65325637f9e2b59fd90bc3441e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/743c278826fab29c058d92b941b2ebcc.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/c8c3278e7de891984cfb5ab3d02392c2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/b65f97a02368bcc3be4dbbeb860ed1d2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/7fc0df0c3361b70bd481ac64745381c0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/ee1c58225a3ddf7e5f4052d3e0345d38.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/a4b29fe16686286e83c5c67f146799ac.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/31e976ab4ef19fee2291f2cbc4fb7d5f.jpg"
-      ]
+      "images": []
     },
     {
       "id": 4933,
@@ -3102,21 +2601,7 @@
       "transmission": "AUTO",
       "options": "Dash cam, Heated seats, Sunroof",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202606/66710428a682b6d65aaab56982cf80bc.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/2e37f30fa5320735811b69edcb82b8a7.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/0725ac72f8aad9e2ef5f6c9c54d27f7e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/cd3d844d96807c8a998d2848cd5785e6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/1628214b0b5d4e368c6b5c1f6afabc27.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/b1616c7a13f1c7f689aa521016f75524.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/e1e69d2007ab077740a9280827024fd4.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/09ffd92ea8630b1610960e4f7eec6b65.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/8ef6f568d18db86c92f43dee22d5d448.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/e0369526ea94d4f6a0300669dc545f00.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/ceafa205e0c1665125260f3e8a91743f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/64bd25a74955ec57ce27a2c738c27c29.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/3f7f9522b8c25fa9e607c0023c0f882a.jpg"
-      ]
+      "images": []
     },
     {
       "id": 4930,
@@ -3144,32 +2629,6 @@
       ]
     },
     {
-      "id": 4923,
-      "title": "2015 RENAULT SM3 NEO RE (28오1436)",
-      "url": "https://www.gorillamotors.co.kr/product/2015-renault-sm3-neo-re-28오1436/4923/category/55/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202606/e243c5fa017f9919c9782a37080427e0.jpg",
-      "price": "$3,500",
-      "engine": "4 CYLINDER",
-      "miles": "78000",
-      "transmission": "AUTO",
-      "options": "SMART KEY ,BLUETOOTH",
-      "category": "renault-samsung",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202606/366949591442cfe0b570f2f178f3b850.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/ae61fed51f46bf28a37dac672ff8230b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/4bbdf6b216ae9c22de01bd06acc72ece.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/b720827e64f2bb7fdd443cc2a55c100d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/0fd03182d124291f0cf09c63a195d2cc.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/65ae88dea23ec1c40c80f7b07aa73a98.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/7fa0cb363abc253cb8144ae60fb6bb5b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/c8ae5b5c23206c7cf5504daea72b2a4d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/240bc2eb3fa44562f3f27a9ff0e2ebbf.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/5af55f885900735aa1ae781f6a0690bb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/8bdaacc32bc010d7746027895e4c4d3e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/be9cee3dc081f87a80e38a02f087c999.jpg"
-      ]
-    },
-    {
       "id": 4922,
       "title": "7 SEATER !! 2013 CHEVROLET ORLANDO LTZ(57러5965)",
       "url": "https://www.gorillamotors.co.kr/product/7-seater-2013-chevrolet-orlando-ltz57러5965/4922/category/53/display/1/",
@@ -3180,22 +2639,7 @@
       "transmission": "AUTO",
       "options": "SUNROOF, BACK UP CAMERA, ISO FIX, HI PASS, 7 SEATER & MORE",
       "category": "chevrolet",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202606/e4da60ec8ca7f26d6275aab11678dda6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/3f1ca5ab845a4ac50f4ca80322f062a8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/d7e729f99addcd595621404a3b378271.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/d56c15ce07982e932bbb59851aebd671.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/52bf3458aa103da88d0639e8b3bb3d4c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/b7e48ac39e605843ee93f8ecdec671d3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/3f34298466b4265d1fe65cf973e0d397.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/ca9d8d54a5126a422207ee1bd6d91898.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/6c5b45c127651b3a2f52cfda43078969.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/276a979e84ee268f0e36787c3ff681d4.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/6bf469ee001c7a66b6b679c91a23a872.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/784c0c828d6edc9adcbc4f049bd6fae0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/a12ac0dcb4ffcff0daa2a5a58de0d782.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202606/8ca9d296262e7f278dd8d7835259d570.jpg"
-      ]
+      "images": []
     },
     {
       "id": 4912,
@@ -3264,20 +2708,7 @@
       "transmission": "AUTO",
       "options": "",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202605/a0d049b448d253add39f603d0b62bd04.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/7be125b23ef6a45a1af2d96a1c4145a0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/c3751cfa7c7ecfb36621be84d34cb708.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/9fb4c32d829f966fba431c06593630bc.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/4f2cff90ab0a3f0f451c15c59f38b6ba.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/516adb2cdfaf0a41b5e54299972b50e0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/e2c47364188b58b270ece968729a0d71.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/c8d857ace04ab5f4007dccc3b8f2a884.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/6b4e9464534d069c18e0b97dc0466a42.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/35c49c62ea80e3ff37c4ea51ccc51205.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/a40ab5f8a56d009ea931aa3067b73d28.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/a2747963de556cb28de3cd9c64b0fc7e.jpg"
-      ]
+      "images": []
     },
     {
       "id": 4890,
@@ -3316,21 +2747,7 @@
       "transmission": "AUTO",
       "options": "NO ACCIDENT,SUNROOF,LOW MILES,HUD",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202605/be06d265e7351802c06fe9db8d3885ef.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/ccd0e34e6a1ef1c93d84304e7ab0b593.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/766978eaaefa044d6aa80974ab2a5e4f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/18f1921d49c33d298fda295f1817232b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/1282c78549c0a9f252f45ac47db2a5c4.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/a7e5890a93442ebaeee1060ca485c696.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/c91a85268085a104b7119074c51ca0f0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/008e3470e8c39d89433822eb1d89a212.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/a721017f36d99867d471568b16cbbe3d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/f1d54858f0845d0955780451358e9c15.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/1375652d3434864107ca7a1ab6613476.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/2ba1478d07af7c9ab14d362ae989e425.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/7ab7873c16672f885e4c0cb6c8135a3a.jpg"
-      ]
+      "images": []
     },
     {
       "id": 4875,
@@ -3343,22 +2760,7 @@
       "transmission": "AUTO",
       "options": "Backup cam, Heated seats, Sunroof, HI-pass, Keyless Start",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202605/80ea941aeaf33dce3c51a68e49f2efa3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/31ecad0abf2ce8838facbb5db0bc02b1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/28e719a69114b0bd68b2b0290e18e076.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/cbbd8fd864a9fd640e15cd5622b020fe.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/e0162d079086f3530b3520444a364a5a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/956cfedac363b6747808fd9367a81580.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/2788ac67f962ecaffdbea9a0188c8ac8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/71e096c16fe4031dab8ec845d3e49d5b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/8e9954edcc16cf26a5d0a79d9c1cf3b5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/6a48faaf3546013093554317420c6132.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/bab1fb39186ab0094631df020613fa28.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/af3f54c04bbb81e6e97c0883ad2e9949.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/fb1a10b1fb72cd8db015c0cec1f1c7b1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202605/68a032283e5dbed2db57f7de5c996d8e.jpg"
-      ]
+      "images": []
     },
     {
       "id": 4870,
@@ -3455,17 +2857,7 @@
       "transmission": "AUTO",
       "options": "SUNROOF, HEATED SEATS, SMART KEY, ALL GOOD TIRES & MORE",
       "category": "chevrolet",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202603/f4927e6da8b46b73d11b570331c696b1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202603/8a5e0914a064c6b85ed2c081f0976576.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202603/0604a463649c2f43492de73a718bc88d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202603/927ae57c9d9fad04a5002a7dcbdd77b8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202603/cfce520ef548ff10f773692ccc0fd5cf.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202603/5d5dcf26b8aedbbfbfce48f33066deaa.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202603/d56980cf8757a470517299228b937dab.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202603/ac2927373d491e37025a785e87332a42.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202603/425cb4c73e76798a458bac68b4b58227.jpg"
-      ]
+      "images": []
     },
     {
       "id": 4757,
@@ -3558,20 +2950,7 @@
       "transmission": "AUTO",
       "options": "LEATHER / HEATED SEATS/SMART KEY",
       "category": "renault-samsung",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202608/651b8d68c1e8a420d11bdefd3fe10009.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/e34b8378a14abc70f60a475da2209917.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/2eb002f9ef745c024b856d01b4026174.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/c6b7ef9c54d6e1e92b67d1c4c96cca23.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/fe244063f3f7d0055478838b2e973b58.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/c93175c9b55ec2f720346ddc2e8ba17f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/f9bbf68f08a5d5af2230f8aab129d202.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/1961247c4831115a942c512f4a267b91.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/0170b151d1d204f4c700451ac03d9893.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/319c8a8e59953f0bab6ac2d7e4430d72.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/f8a7434a01d308f9a066b62baae8642b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/f34e2611a31e929bf303b57931ccfafb.jpg"
-      ]
+      "images": []
     },
     {
       "id": 4644,
@@ -3584,23 +2963,7 @@
       "transmission": "AUTO",
       "options": "Backup cam, Heated/Cooling seats, Sunroof, HI-pass",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202608/bf9f8be7d72a751e2ea69236f4e8decf.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/dee5d61adeb412610321b1bdb60437ee.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/d5e9dbaefce9c227857dc2ee1a00e831.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/cd4c1d02eb1a559c1bc576beb415a822.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/47ee0b94a3e05f6d479e359f708074e8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/9effd204944bc1efaaf767479a50e406.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/e3147ea69878b7c4d591fbb7e317c978.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/8638f84fc8bbdfcb08e44ca0f67e2654.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/b61b85caae647ffeb39493c576fd9f4f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/1990dd9f552ee7c7109800e4e3089197.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/69698522d07a1b74054386e2acbf600c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/39fec9cd5d743ad68f639ef5a3190db7.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/bd37b3b32dd87771cb9460374da527cb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/8be147c9d1efeb494d7546ccc7323679.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202511/82418c13c95d73e6c4a6f54f57df8ee1.jpg"
-      ]
+      "images": []
     },
     {
       "id": 4576,
@@ -3670,23 +3033,7 @@
       "transmission": "AUTO",
       "options": "PUSH BUTTON START, BACK UP CAMERA",
       "category": "chevrolet",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202605/38620696cc995bc7bdc326e95eee03c5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202508/8d349b056734a2f30fb426531d09e158.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202508/f61fbd65caebb8cd316a8204ffa98fad.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202508/4e8fcb39625b276b2e735713ff972408.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202508/4182afd9f8928a07c02ada51b0fb6a59.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202508/2d75e3667a61b02609b32e9be3d725a6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202508/339547665e851b925483a504f42ad1c8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202508/e3c44d22167cee2de03771a2f68529ab.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202508/9313a9b62a5d10b98693484ca6f9ec8d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202508/1678530779bda528f7d2213b82471744.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202508/ecec55b47fb23b55d09a616c46dea4ea.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202508/ed834da396d541d0a1e0b7518940e3fe.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202508/dedc305487f04249eda31d9dc17ba388.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202508/e4c69b729f26886a4e50e9697603a365.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202508/5f1fda9e363bf5f83ffba619bf1515ac.jpg"
-      ]
+      "images": []
     },
     {
       "id": 4495,
@@ -3802,18 +3149,7 @@
       "transmission": "AUTO",
       "options": "",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202410/77da7144371e4597ebfbd118baef9fa1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202410/175e136112151be3c99f8548bf9304a0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202410/7565df78119bcf0aa1fd2ccecad9e749.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202410/29a9c618f9a98b8561a510f2bde85756.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202410/c494741e06b52c4d1ca5af93b2482f5a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202410/8435ebdb08f59418c697591f27780a08.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202410/4fca650833801019c6cf407e3ba08307.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202410/1cafa2ffa19c00acac9558b647ebd726.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202410/e2e8565a47b1bf7e0072102244add1f2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202410/2fb6e7f94aacc564fbb35974f95b2950.jpg"
-      ]
+      "images": []
     },
     {
       "id": 3852,
@@ -3826,19 +3162,7 @@
       "transmission": "AUTO",
       "options": "Backup cam,  Android auto/Carplay, Heated seats, Sunroof",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202505/b0cc0750027689f0bd43ea69bfea18bb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202505/3d5626f4b501e0defb992cc991ab765b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202505/b46c4d7e0e1b67eb11eeb3c390dcc9f9.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202505/0a26ab6f7a40dc3e8ae8c5c8c58fc445.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202505/3d165335ba238490065b329b6f9a3a80.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202505/8be8f74b74bfd50936a6637e3fa5ffae.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202505/75b0984cb9683c15ed70984f806f2e9e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202505/0c9e159d93983fdecbec9568d5a1a87f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202505/3a97bbdf0eb249c31a372a8416beab4c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202505/81129844fefc975381ca2ab0fcd51527.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202505/431e46384d6e0f8bc8ead45e67abef08.jpg"
-      ]
+      "images": []
     },
     {
       "id": 3712,
@@ -3851,19 +3175,7 @@
       "transmission": "MANUAL",
       "options": "JCW body kit,Smart key",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202405/5daebd8c0327a848b0e72b4bf27965f6.png",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202405/8b205a4eacc487fb39ef89a9c5bdceeb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202405/2b0216a2dd02d1df6a28d8c318539c43.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202405/e132253e8eeace4c7b2b92446b3f5944.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202405/a6f6cc481c2a5b423a89b4a504115cc5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202405/fa86321a00ce8235ccc3646ab60b2910.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202405/6660c177f1436edfee6d25408d1a90c0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202405/52c83c37c1be8fadcf431f216393e215.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202405/ec2d27d0376ff22bb3558966f4b6cb34.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202405/667fc394a2c59b74b7451ddf6c503eef.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202405/031be0d71f0ff79ecac63a5d600b1f5d.jpg"
-      ]
+      "images": []
     },
     {
       "id": 3670,
@@ -3903,21 +3215,7 @@
       "transmission": "AUTO",
       "options": "330 Horsepower",
       "category": "others",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202404/0be6555902108f500cee4fe1363bbf12.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202404/4442836462f75b2272fb9c357f73769a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202404/a4ab25167af65717976895d0749e186f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202404/cb3038614e1c353a991cd8dadc900866.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202404/7434c17c0652de19831e4c1de8e77724.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202404/8674688961a726e19dd4752357dee7e5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202404/a97380a51502675882865849cb1ef928.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202404/1bdd275d5f456075d139aea7c4e16547.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202404/0064fb6859bcd7465eb4ae032d430b15.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202404/6b1da3d3faf71ea74461507a288f680b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202404/d8f00d821d90c7e21b2d3e308777c2e2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202404/29d261e0aff26306e2395d06cd027b3b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202404/e6bf02f6dda9e1e2afa2f04e8164540a.jpg"
-      ]
+      "images": []
     }
   ]
 }
