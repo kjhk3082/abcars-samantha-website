@@ -1,7 +1,90 @@
 {
-  "updated": "2026-12-18T03:59:23+00:00",
+  "updated": "2026-12-18T12:02:32+00:00",
   "source": "https://www.gorillamotors.co.kr",
   "vehicles": [
+    {
+      "id": 5318,
+      "title": "US SPEC !! 2012 SUBARU OUTBACK AWD(53거4112)",
+      "url": "https://www.gorillamotors.co.kr/product/us-spec-2012-subaru-outback-awd53거4112/5318/category/62/display/1/",
+      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/236911d3424fcce12bbcd30922f962fb.jpg",
+      "price": "$8,500",
+      "engine": "V4",
+      "miles": "77000",
+      "transmission": "AUTO",
+      "options": "ONE OWNER, BACK UP CAMERA, ANDROID AUTO, ALL NEW TIRES & MORE",
+      "category": "others",
+      "images": [
+        "https://www.gorillamotors.co.kr/web/product/big/202612/45131b8fcfed37b512f9c5f097d37939.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/a1ad3865e3b1b452251304ae0e94def6.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/3654c8f12884f4a83f777aadcd8395ba.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/a6102ea5bc4b2f8779630d6c65aa327c.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/89aa55714a6b74af392f8310236d125d.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/082ca5d6e2b4179272321f0c3a796747.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/785b337ef10a3e044c24f4e1c05c3479.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/01a3dd71b61fe943739dd594c73af92e.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/71271434a5b842f38f043316ec199605.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/ae276b44eff0d618774d650b67529547.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/409244f5e4d295b7feffb55cf3046aff.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/8adc83b5dbc4123a9d340d1019e7d3c5.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/54f1807f052445c20fdeee6b1bca13fe.jpg"
+      ]
+    },
+    {
+      "id": 5317,
+      "title": "GASOLINE! 2016 RENAULT QM5 RE (07노0767)",
+      "url": "https://www.gorillamotors.co.kr/product/gasoline-2016-renault-qm5-re-07노0767/5317/category/55/display/1/",
+      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/c5249b24544aa3c08fb345e20df34866.jpg",
+      "price": "$4,200",
+      "engine": "4 CYLINDER",
+      "miles": "108000",
+      "transmission": "AUTO",
+      "options": "BLUETOOTH / HI PASS / ISO FIX",
+      "category": "renault-samsung",
+      "images": [
+        "https://www.gorillamotors.co.kr/web/product/big/202612/c98a43945ad10d1901a207c0c2750e19.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/0edf0c6f80cc503896575b22bceda5a1.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/deed20b44a8b4f04023da137a0ad8928.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/1d1f21e38352ef77b42f00aaface28a2.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/ae084f2d5440606c92cce33a8e999e34.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/98ef19b17fbdd713904c46d9a85cf16b.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/f08ee6461ed26a47e7bec0359b91be22.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/f202775bfb4f1e891017bd6b23192aa4.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/16ca40f56029162a6dd683753a29ffc0.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/efa7083898bf865914ed512a47fbd11b.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/200e6bb2193ab48904df8775344f0bc7.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/302d9996b5d175ea619c8aa65d945100.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/d864266f639f92a1ed81a49b75a16b61.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/8464426d7158f307e43a4ffd6cdd313d.jpg"
+      ]
+    },
+    {
+      "id": 5316,
+      "title": "2009 RENAULT SM5 (64로4269)",
+      "url": "https://www.gorillamotors.co.kr/product/2009-renault-sm5-64로4269/5316/category/55/display/1/",
+      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/46ec94e5a9bbb6534c5d262e10de3718.jpg",
+      "price": "$2,800",
+      "engine": "4 CYLINDER",
+      "miles": "62000",
+      "transmission": "AUTO",
+      "options": "BACK UP CAMERA, DASHBOARD CAMERAS",
+      "category": "renault-samsung",
+      "images": [
+        "https://www.gorillamotors.co.kr/web/product/big/202612/da878294ed711dc2020feedd27119510.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/53840943f7c8e6cd248569d3884b6910.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/2769ad4c78c717cfa232411c888e022a.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/e1c9cdad09b738aa463a00a846517a91.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/1f7a55ceadbda2e7ad6db7c6bee87426.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/5d25f2f44037a63be464eab9925a6107.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/14e087a0f8a6e704d4f9e700454176c3.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c5c076f487c039daac87dda16f7357f5.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/d2f24d04a020a5f9e9ff7f802d9185b3.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/44d0418f0e174286a1475546dce1e13f.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c3064548ff1650663c3735c49f91e9e1.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/08f68f7657680d165a530cb43fbd4779.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/79be21bf1ec442994ce016a4207b50c6.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/71de6e3791d0540c149624fa5e80d25e.jpg"
+      ]
+    },
     {
       "id": 5315,
       "title": "2009 RENAULT SM7(30모4304)",
@@ -1262,30 +1345,6 @@
         "https://www.gorillamotors.co.kr/web/product/extra/big/202610/e8cef0bc87ad0538978f26f13423c923.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202610/d2874950cf4faa253b76c28f09275706.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202610/576ec3dba1b95d08780df6278eacf3ea.jpg"
-      ]
-    },
-    {
-      "id": 5243,
-      "title": "LOW MILES! 2010 KIA SOUL(377구1682)",
-      "url": "https://www.gorillamotors.co.kr/product/low-miles-2010-kia-soul377구1682/5243/category/52/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202610/d7c2a2a6437305c4a9a1a679dfb5009c.jpg",
-      "price": "$3,900",
-      "engine": "4 CYLINDER",
-      "miles": "54000",
-      "transmission": "AUTO",
-      "options": "Heated seats",
-      "category": "kia",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/8814efc324e650fcaa8f24ee682e014b.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/e9b9cb6d67916aa773b4376662efe0a3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/a0f80803fedabd5d48ef97b574815e74.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/b4b7197db2660a7168ce14283c03bbea.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/f88b23de9e3bdbb03a982167ca919d2a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/3a80c3f3d78528d2e80cfe37f26fb8b5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/ad52ded14440b93561020cf8ee38e63e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/734bf8c25747a849537bf421dee76516.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/ede7ce92873e1a3d500dc4759601f0fe.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/b9a5ed9bda9365b8764747b823447185.jpg"
       ]
     },
     {
@@ -2845,31 +2904,6 @@
         "https://www.gorillamotors.co.kr/web/product/extra/big/202607/7faaa71f76e80c132cd9124bbbeca8c3.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202607/fa1b72f21ea16e60b8f025d4b8a08e56.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202607/c8371363ee8b06876d60e2d6589ad58a.jpg"
-      ]
-    },
-    {
-      "id": 5040,
-      "title": "US SPEC!! HYUNDAI GENESIS 3.8 (15무5002)",
-      "url": "https://www.gorillamotors.co.kr/product/us-spec-hyundai-genesis-38-15무5002/5040/category/51/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202607/0cc8373334ae496af0a4bff2f11d8d0f.jpg",
-      "price": "$3,900",
-      "engine": "V6",
-      "miles": "108000",
-      "transmission": "AUTO",
-      "options": "ALL GOOD TIRES, EXTRA CLEAN",
-      "category": "hyundai",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202607/e053b1855e47737c3d241bac9dccff67.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/cd87aeb06142a0a34e2ffce73c3ca30a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/d6a82615e803b53751a53ca8590b0d00.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/8f327c4aef1c3425b4be9208e463fcb1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/f89dded41ad04ff147f6c310a84e2720.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/38a62460fcf4bebd76cafffb2ae29d1e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/f5bfb211878db3f9a72f34fad40cfd4d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/db69e012eaac77a3cfbe87a641ed7d9a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/b2671383dde37d63bb8f32ac42f2c58e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/d4916cc8a4e727b2b8d91f430271d485.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202607/bce08b8cb22f541854259fcf1671e101.jpg"
       ]
     },
     {
