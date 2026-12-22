@@ -1,7 +1,88 @@
 {
-  "updated": "2026-12-21T22:25:46+00:00",
+  "updated": "2026-12-22T05:36:35+00:00",
   "source": "https://www.gorillamotors.co.kr",
   "vehicles": [
+    {
+      "id": 5321,
+      "title": "LOW MILES! 2014 CHEVY CRUZ(259소3315)",
+      "url": "https://www.gorillamotors.co.kr/product/low-miles-2014-chevy-cruz259소3315/5321/category/53/display/1/",
+      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/fd69b1a8b99bb0744ef1978c84671bfc.jpg",
+      "price": "$2,400",
+      "engine": "4 CYLINDER",
+      "miles": "79000",
+      "transmission": "AUTO",
+      "options": "Backup cam, Heated seats",
+      "category": "chevrolet",
+      "images": [
+        "https://www.gorillamotors.co.kr/web/product/big/202612/b155b80ee9c88730432f1ef836f34ca8.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/38fd1f32d667947cdc259670f1e35ba6.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/2b6add09c61b1f4420bb758e4b8f51c6.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/1bcbe1458cfa641e458fbf45a9411ab1.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/303809a283696ea0f3b5e561c590cf7c.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/8f239697c76ac9fcbd040398dfa9ac24.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/700f838d8294599b5cd61cb9c7af7252.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/493edc453a54c5085c5f83c7147705fc.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/b342dcce1dd47ab7465cccfce13b8060.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/1fa960ef672daf062a47db3fb3b9acf7.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/147714db8557b48fa7028dbf3d391ca7.jpg"
+      ]
+    },
+    {
+      "id": 5320,
+      "title": "LOW MILES! 2009 RENAULT SM5(18서6857)",
+      "url": "https://www.gorillamotors.co.kr/product/low-miles-2009-renault-sm518서6857/5320/category/55/display/1/",
+      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/e876c6a30fef4a51659cb3ff70e56364.jpg",
+      "price": "$2,200",
+      "engine": "4 CYLINDER",
+      "miles": "73000",
+      "transmission": "AUTO",
+      "options": "Backup cam, Dash cam, Heated seats",
+      "category": "renault-samsung",
+      "images": [
+        "https://www.gorillamotors.co.kr/web/product/big/202612/56c00b3e5c93fd64ae19428fca7682c6.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/73b2cd5db6aa6926100ad07981d3c1da.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/35976e0841d44cad58d5ee3b6a78ff5c.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/63475b8045a9bdb1347f537663331792.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/f25fa6314393b06d505bac8036619e68.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/225ba7b613f9daf97506967bb467622c.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/a05ccccddf124a9b5b6be2196daf1613.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/1491813d20852b94783926313c00122a.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/a5f2b7b1e729e3754f298973bb2deb0a.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c8151bb4a9cf663910292e56a7250ebb.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/92ed4dd2acc60d114451b68112edbe94.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/1cd26cc267dc5f583f1cacf238679546.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/39f214b3094d4c130120276eff3b2f59.jpg"
+      ]
+    },
+    {
+      "id": 5319,
+      "title": "2016 RENAULT SM3(31도4184)",
+      "url": "https://www.gorillamotors.co.kr/product/2016-renault-sm331도4184/5319/category/55/display/1/",
+      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/7074af373f4d5a1e8bff7932cd2497a8.jpg",
+      "price": "$2,900",
+      "engine": "4 CYLINDER",
+      "miles": "101000",
+      "transmission": "AUTO",
+      "options": "Backup cam, Dash cam, Heated seats, HI-pass",
+      "category": "renault-samsung",
+      "images": [
+        "https://www.gorillamotors.co.kr/web/product/big/202612/52cbc0b01f88da36d0b897ec2ce39ea2.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/57001f437ddf6bdeeee8fe6db245ffe0.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/3fb1488e8aa7ca364847208660940803.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/e9044410d4958fa4d1bdd79393e2199f.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/edfdfce57fa63a611d0a5fc59c8abab7.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/885145306b58035fb87a54ff181cad30.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/34cf3b5463da1e528dbcb7b95248d3a8.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/d4fb872d29d208e3222735b0585350be.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/2c1612c19965f15c9b990e360f2cec97.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/12fae0b7a3ea275beef95614cb2ff357.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/8041f19ae69d40a8c2f38c0ae5dd9ad6.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/1906c4ce8af27d6c0c66bd0594bc303c.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/f176d8a3f6246816c10b00488e5ce580.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/86063e3c50a41bd5fda9e67d5a9ba71a.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/710c01f8355576172efabbbf249fa853.jpg"
+      ]
+    },
     {
       "id": 5318,
       "title": "US SPEC !! 2012 SUBARU OUTBACK AWD(53거4112)",
@@ -83,33 +164,6 @@
         "https://www.gorillamotors.co.kr/web/product/extra/big/202612/08f68f7657680d165a530cb43fbd4779.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202612/79be21bf1ec442994ce016a4207b50c6.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202612/71de6e3791d0540c149624fa5e80d25e.jpg"
-      ]
-    },
-    {
-      "id": 5315,
-      "title": "2009 RENAULT SM7(30모4304)",
-      "url": "https://www.gorillamotors.co.kr/product/2009-renault-sm730모4304/5315/category/55/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/7defcd2b2ca22a2bdebdd34765941010.jpg",
-      "price": "$2,400",
-      "engine": "V6",
-      "miles": "91000",
-      "transmission": "AUTO",
-      "options": "Backup cam, Dash cam, Heated seats, HI-pass",
-      "category": "renault-samsung",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202612/eff7bc205bc3c334abf1db3769fff1c6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/f1c3588c1e5f195f820d437ca6b5102e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/8d903f447c8d4c8636857a7465a64e13.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/5961f4efb6d74aa3a6a04ef6ca4f0a67.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/a8485c85d4b87fb8f73c8e23f2f8beae.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/76779228674421750dbcb12f26a9e4b5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/37d2d92956bf0ac5c47670a294890b6f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c31047c91dc0183805dcb2538266ff73.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/ae856fd02552f69b3ecf21bd61462225.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/7c7c1ba30af4138ba98d877408d377c8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/157d08ad8a9eb36fe32f3ea4847c857a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/50e5d3963a43b9c405a175b4f41991a5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/6d6204aadf44717cef4f44042add9eca.jpg"
       ]
     },
     {
@@ -217,35 +271,6 @@
         "https://www.gorillamotors.co.kr/web/product/extra/big/202612/4a041a49c7df78a49f383bcd0982820b.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202612/8e52df708d25f9900a93382ceba883d8.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202612/818a478204d7abaf009302221209b227.jpg"
-      ]
-    },
-    {
-      "id": 5309,
-      "title": "LOW MILES! AWD! 2015 GENESIS 3.3(19너6520)",
-      "url": "https://www.gorillamotors.co.kr/product/low-miles-awd-2015-genesis-3319너6520/5309/category/51/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/7c4c7ac8fa94dc250a7afde82f9555a8.jpg",
-      "price": "$7,900",
-      "engine": "V6",
-      "miles": "68000",
-      "transmission": "AUTO",
-      "options": "Backup cam, Heated/Cooling seats, HI-pass, HUD, ACC, AWD",
-      "category": "hyundai",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202612/ab869d02e7b35c906daf8e15fb66245e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/07053e6c237264631cc961b0b6788883.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/4911a504876ac81d9b448edc81de8799.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/5cc4009ae13107793d8827a14d135e9e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c0e43aafc60a7228de355476143b56df.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/ac46971381ed51267ead775898ac9664.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/36ada043db259b620ae46ef3bd1ec684.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/ecf69587b0723fa01a0b55fb02fe9848.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/fa2b0996b05c441b5e5fa08f3b989248.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/46788b2f5c3176d6ee5cfcd298127904.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/7945a24a8f15e2fbe4562890e47d46b6.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/7a29c58ee12377b2c0f317522fa0bfc3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c53ec3e1be7095b4fe2b1f3371ed4453.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/d625f80fbdb0435d296718c593e9e6d8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/42139fccff1c864c55a940404fe5779b.jpg"
       ]
     },
     {
@@ -1785,32 +1810,6 @@
         "https://www.gorillamotors.co.kr/web/product/extra/big/202610/6cf1d373cdaff0430b4f61dd1c6453dc.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202610/4d14e3bec0e98a81bc9713fe697c83a0.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202610/459dafcf045e172fe3c41a77c9944531.jpg"
-      ]
-    },
-    {
-      "id": 5205,
-      "title": "2009 GENESIS COUPE(360러1703)",
-      "url": "https://www.gorillamotors.co.kr/product/2009-genesis-coupe360러1703/5205/category/51/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202610/8dc27198a7e6a0662996e1b4bb3bd3a4.jpg",
-      "price": "$3,500",
-      "engine": "4 CYLINDER",
-      "miles": "89000",
-      "transmission": "AUTO",
-      "options": "Dash cam, Heated seats, Sunroof",
-      "category": "hyundai",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/9ed102f9d24a5feb7639ce7be0fdb893.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/ddb8338ed8130e0d41ce6e0ccccec900.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/fd3fabeabd6c78ee8c850505debef548.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/4a46d3a45ab2a30ca244f3cf64ed3931.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/b434e4ec69e94a9d16cf4ef897bb5bfb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/c1209216dc5d91ac0cb3566b34d54924.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/048c43e608efb739e76de90c1ab4a44f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/030c5cfe6a9cf8f64a2d5d6337e85df2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/4c0c69c53733a40c96fe1f606ffa2872.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/397755e725ceab2fd250d564e2bd8678.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/f6d48547567375a0e528a6a2eb1528bd.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/cf760a42842448b401b368659bfa3e5d.jpg"
       ]
     },
     {
