@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-26T00:57:18+00:00",
+  "updated": "2026-12-26T09:29:01+00:00",
   "source": "https://www.gorillamotors.co.kr",
   "vehicles": [
+    {
+      "id": 5326,
+      "title": "2020 HYUNDAI SANTAFE 2.0 (294고3830)",
+      "url": "https://www.gorillamotors.co.kr/product/2020-hyundai-santafe-20-294고3830/5326/category/51/display/1/",
+      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/0e8132faddaf56e9edc98a20f05612d8.jpg",
+      "price": "$11,600",
+      "engine": "4 CYLINDER",
+      "miles": "76000",
+      "transmission": "AUTO",
+      "options": "SMART KEY ,HI PASS",
+      "category": "hyundai",
+      "images": [
+        "https://www.gorillamotors.co.kr/web/product/big/202612/6e94cefb8482e68e27ec7ce25c852caf.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/4d6aa9e55dbca38b5e2d1582e7e67013.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/b94b94e1ff2b4f4162e5daa0e892eda9.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/7aaef74dfa5060c5b9f9f912165ff710.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/71c676f4386f07a0b6b00b5b368409c1.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/8053e546f05596a4700d54c38984e5d6.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/db9a187d39909b8a9895b41acafe5934.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/023b4aa9958a3852bc66e7f7b0241f4b.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/0a0278a89f0cc1b0597bd371058fb57c.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/8c4f19a6d688eaf18b7354fb2417c14e.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/11fc7641e944f45dff309b2c3e02e209.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/b8f7a1276273280b07d2ea419ff5997a.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/ea133bc6e055dada554dc4f0aab0af89.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/4fbe8fcec21f01829066fbbe23111bb3.jpg"
+      ]
+    },
     {
       "id": 5325,
       "title": "2015 NISSAN PATHFINDER 4WD / 7SEATER  (207주1144)",
@@ -11,7 +39,7 @@
       "engine": "V6",
       "miles": "84000",
       "transmission": "AUTO",
-      "options": "REAR HEATED SEATS,RAILER TOWING DEVICE",
+      "options": "REAR HEATED SEATS,TRAILER TOWING DEVICE",
       "category": "others",
       "images": [
         "https://www.gorillamotors.co.kr/web/product/big/202612/438b8a9c1376b5c1be25d9a7f5e751e7.jpg",
@@ -1205,34 +1233,6 @@
       ]
     },
     {
-      "id": 5253,
-      "title": "2011 KIA FORTE COUPE (30더7392)",
-      "url": "https://www.gorillamotors.co.kr/product/2011-kia-forte-coupe-30더7392/5253/category/52/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202610/a1815bab218396eca5a677dc6f5db762.jpg",
-      "price": "$4,200",
-      "engine": "V4",
-      "miles": "45000",
-      "transmission": "AUTO",
-      "options": "ANDROID AUTO / APPLE CARPLAY",
-      "category": "kia",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/8f3f9561d49c15ed55bcf737cebc49f4.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/25be22e7ed11ef072d98ffa07887994d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/b35a6ecfecaf6fa7887a69692288a3d5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/498dd05a3e9a22f793d84af629a47392.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/e2773eb38f4a27c32c79b90900b94efb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/eec9cd499864d0ad14d97e86706fd0ce.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202611/ec858e074561d3932ada336a1cdc8a05.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/18c1b237d126ca1ae63e80312b025982.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/cff34cd5a122a9c3ad055a4426c29b47.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/ea5ab96193e3a6ce10b0bc9bf44d24e5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/c1f654145c09d8ca5a1b53016fec5fad.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/1692151d58ba7b1426eea89bda698b82.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/0560218e77f970ae9cabfe3f73d15685.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/a6b499de0fec95ff8347cab47db53611.jpg"
-      ]
-    },
-    {
       "id": 5250,
       "title": "LOW MILES! 2014 HYUNDAI AVANTE(15머9745)",
       "url": "https://www.gorillamotors.co.kr/product/low-miles-2014-hyundai-avante15머9745/5250/category/51/display/1/",
@@ -1284,32 +1284,6 @@
         "https://www.gorillamotors.co.kr/web/product/extra/big/202610/ad49cc60d07abf87b1348574dacc8117.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202610/0f5d8e83e2dc894376024b177d414b42.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202610/ce01448ac44fb26e743fc6d832fdc7b7.jpg"
-      ]
-    },
-    {
-      "id": 5247,
-      "title": "2010 KIA SORENTO TLX / 7 SEATER (15거4001)",
-      "url": "https://www.gorillamotors.co.kr/product/2010-kia-sorento-tlx-7-seater-15거4001/5247/category/52/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202610/d149e5976c8660eee1176c6a6123c7eb.jpg",
-      "price": "$4,900",
-      "engine": "V4",
-      "miles": "66000",
-      "transmission": "AUTO",
-      "options": "ANDROID & APPLE CARPLAY , BACK UP CAMERA",
-      "category": "kia",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/3caea3d735e90f58f72562a5330ec4a8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/270354aa7fae4d84cc85bc3251938d85.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/37a1522f81db6beed9356671f141997d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/4d2f8521ba5d30935ab99acc37355f1c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/ec47e69ef16d44336229778a8269bf21.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/98bc07f19e1c9ee45362efb383302997.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/498ab2b25b0149327456ac08873e336f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/23ccbc4b53493c1751bada972b9d9ca8.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/9100ea5de57b8fea52c7eed0c3debff0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/381515371dfad3ee872823b69c680108.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/aa8a8364b7246453d3bad4284cc8fed3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/49a4a1ce5b83d2832cd2e03ecaf26d8e.jpg"
       ]
     },
     {
