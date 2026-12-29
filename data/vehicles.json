@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:01:58+00:00",
+  "updated": "2026-12-29T05:58:24+00:00",
   "source": "https://www.gorillamotors.co.kr",
   "vehicles": [
     {
@@ -109,33 +109,6 @@
         "https://www.gorillamotors.co.kr/web/product/extra/big/202612/40e61c3b3783f2b637f906cbcbbf57d6.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202612/5529c77a06bb4d4d33297df52daf8088.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202612/ead7e5337eaeea8ee5e49788e9356b2f.jpg"
-      ]
-    },
-    {
-      "id": 5322,
-      "title": "LOW MILES! 2012 KIA RAY(271두7729)",
-      "url": "https://www.gorillamotors.co.kr/product/low-miles-2012-kia-ray271두7729/5322/category/52/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/deb121e04565763179a118ba276c1866.jpg",
-      "price": "$3,900",
-      "engine": "3 CYLINDER",
-      "miles": "68000",
-      "transmission": "AUTO",
-      "options": "Backup cam, Heated seats, HI-pass",
-      "category": "kia",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202612/c569c15ebd19b5113eaaf9804a9d3bd0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c32729bc87188edb6572c3fc10db5530.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/9b9cc120de9335e6c14f015e5290ff17.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/426464e0299fe5d7bc72039f529b7ae2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c4994038b04e35a4c248ed43d7491081.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/1698a1307c388a10f2739dbd9bf37396.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/97d2618910d3a81dcbd8e2fc8e8c8731.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/29661e9da1ee21d7ae37786b553bbccb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/671bbc2b4441acf502cb057f40d5debf.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/7fa7414cf08ae6ae7955d70488d2c779.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/e69d65e96df824b8ffcff35e0e7aca4a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c893dfc56d9207babbb9f38cf1b5eebb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/0979e7c8c3998e9355f1bdb43b3aa37e.jpg"
       ]
     },
     {
@@ -273,31 +246,6 @@
         "https://www.gorillamotors.co.kr/web/product/extra/big/202612/08f68f7657680d165a530cb43fbd4779.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202612/79be21bf1ec442994ce016a4207b50c6.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202612/71de6e3791d0540c149624fa5e80d25e.jpg"
-      ]
-    },
-    {
-      "id": 5314,
-      "title": "LOW MILES! 2007 RENAULT SM5(33무3220)",
-      "url": "https://www.gorillamotors.co.kr/product/low-miles-2007-renault-sm533무3220/5314/category/55/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/d2c5a4a83e2bc3896d714d50246eddef.jpg",
-      "price": "$2,200",
-      "engine": "4 CYLINDER",
-      "miles": "45000",
-      "transmission": "AUTO",
-      "options": "Backup cam, Heated seats",
-      "category": "renault-samsung",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202612/4c5e78f8c95e67401eaf235f14c33144.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/adae692d638d51a2e348b854e03586df.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/0f3fbba0870e141cc74f9ffbbc12bc13.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c2df8fbc4bd4ddbe5d141ce6c902e8a5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/50b944fab53c78bbfda5115d1fa50493.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/99094983b4eedda9fc806601949f6d1c.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/ccbcc3f364236da11e170d72a69437b2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/5e6209fad1754c07e9c0d5a6312618dd.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/13e9332567113fc1f179e62165dd6735.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/fc9985cc4b08e373f98d48ff649f719d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/0d8cfb2c8d3ae4a8b6c6c52403d5186d.jpg"
       ]
     },
     {
