@@ -1,7 +1,62 @@
 {
-  "updated": "2026-12-30T05:00:00+00:00",
+  "updated": "2026-12-30T13:43:09+00:00",
   "source": "https://www.gorillamotors.co.kr",
   "vehicles": [
+    {
+      "id": 5328,
+      "title": "2012 JEEP WRANGLER JK 2.8 SAHARA (60어1241)",
+      "url": "https://www.gorillamotors.co.kr/product/2012-jeep-wrangler-jk-28-sahara-60어1241/5328/category/62/display/1/",
+      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/3d86e1add4462b767d56d85058313ef7.jpg",
+      "price": "$12,200",
+      "engine": "4 CYLINDER",
+      "miles": "70000",
+      "transmission": "AUTO",
+      "options": "NO ACCIDENT, 4 BRAND NEW TIRES",
+      "category": "others",
+      "images": [
+        "https://www.gorillamotors.co.kr/web/product/big/202612/8a6af901d91a0c533dca61f26bfa9803.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/d9152e0bca8c5f0c7ec2618524e7893a.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/0fba10507a16d4d2ca841d66a9aa3313.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/ca61bf20d70df75f598e07c3fa6d34a9.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/b3e29d7e786e0e167ccdc23abc39e55a.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/60a81c289dc9ef8fc768fd84923999b7.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/910c9f52a72bf5a83677e391e88b12e2.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/bc9c0698035d1ea5da3db1d0fa29dd41.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/01a4d9f88032a3d49c996d3d40d6b229.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/a438525a5eb502df96d4ec02de264280.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c39af801f5de6ffe778fb11af7b83854.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/d11c190b312a4385bdfe891bc57cf253.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/8a20a0f152915dbedaddf7dca7d6cc48.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/a1265d2ccad6ab20698f89029e619cf3.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/ae6594a24f66979268a3271a34700412.jpg"
+      ]
+    },
+    {
+      "id": 5327,
+      "title": "LOW MILES! 2014 HYUNDAI GRANDEUR 3.0 (59거8212 )",
+      "url": "https://www.gorillamotors.co.kr/product/low-miles-2014-hyundai-grandeur-30-59거8212/5327/category/51/display/1/",
+      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/e9e229180f422527f8d95b8c80e555c1.jpg",
+      "price": "$5,800",
+      "engine": "V6",
+      "miles": "54000",
+      "transmission": "AUTO",
+      "options": "LEATHER / POWER / HEATED / COOLED VENTED SEATS",
+      "category": "hyundai",
+      "images": [
+        "https://www.gorillamotors.co.kr/web/product/big/202612/f03443eec88aa6bead4b7ed909a2e2e7.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/10b0bd8e68693bdb9a268905b934e409.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/70876d1dfbaf1f9da0c0be722e5c8a41.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/299a808472f0af8358c502482295c5ca.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/25dde1873c35492e7c016cf531922528.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/f595a0201602a0bd4f0178c194997e46.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/7ab7f1641f45530f5abde066de162e9e.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/89c6072ac84c7139695cf411c05dd4be.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/b715e43bbd46e5a25b2f7aba89811c0b.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/fff8166e9adbbc07f009ef1d1cbbc64e.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/f602f0638deefd9ec2b3ddd2b6175746.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/47dea5d11ecb7a13eba99a01ced0fecb.jpg"
+      ]
+    },
     {
       "id": 5326,
       "title": "2020 HYUNDAI SANTAFE 2.0 (294고3830)",
