@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-31T05:02:30+00:00",
+  "updated": "2026-12-31T13:56:18+00:00",
   "source": "https://www.gorillamotors.co.kr",
   "vehicles": [
+    {
+      "id": 5334,
+      "title": "2015 KGM REXTON W 4x4 / 7 SEATER (29노20109)",
+      "url": "https://www.gorillamotors.co.kr/product/2015-kgm-rexton-w-4x4-7-seater-29노20109/5334/category/54/display/1/",
+      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/6b0396bddded973349501c022dab705c.jpg",
+      "price": "$5,400",
+      "engine": "4 CYLINDER",
+      "miles": "64000",
+      "transmission": "MT",
+      "options": "ONE OWNER VEHICLE,4x4 AWD,BACK UP CAMERA",
+      "category": "ssangyong",
+      "images": [
+        "https://www.gorillamotors.co.kr/web/product/big/202612/acba8cedfb7da3ead4efbb66a7f8989d.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c7658d73ec46c5e5337180d99282e4ad.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/67121e4e75685d14a689c05b2262aca0.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/4b46aa695ed887048e6838a850d9e459.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/af5391e49a0635034ea65401543f7f37.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/dee2b43ffd12c748fcf050bb62510744.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/2115f4bed383b736398baf757dc59842.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/8466e3a438c694e29abd3e092987e649.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/6cc11bcc7db30a98c8d1a5064a05b0d0.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/c23a72498c7b965c68ae73752df00f52.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/2628f91aa93337153e178c4cccb19c99.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/758def0df75084a6366d9f01a661a4aa.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/3b212b1897f001709b9c8543c429519e.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/265cd17d7392b6687ae960e311558d13.jpg"
+      ]
+    },
     {
       "id": 5333,
       "title": "2009 RENAULT SM7(61누7747)",
