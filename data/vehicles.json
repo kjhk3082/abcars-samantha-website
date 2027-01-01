@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:26:04+00:00",
+  "updated": "2027-01-01T14:33:23+00:00",
   "source": "https://www.gorillamotors.co.kr",
   "vehicles": [
     {
@@ -685,34 +685,6 @@
         "https://www.gorillamotors.co.kr/web/product/extra/big/202612/2003a60e1f84c3325e7327ae56ed026f.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202612/2e9c06a5bbfe702065d9235122cbec9f.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202612/102fa7760241ebc937def2f55fdb1cd7.jpg"
-      ]
-    },
-    {
-      "id": 5300,
-      "title": "2015 HYUNDAI GRANDEUR(61조4869)",
-      "url": "https://www.gorillamotors.co.kr/product/2015-hyundai-grandeur61조4869/5300/category/51/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202612/a45f4ef0ecae83a6deaa39214bd46063.jpg",
-      "price": "$5,000",
-      "engine": "4 CYLINDER",
-      "miles": "86000",
-      "transmission": "AUTO",
-      "options": "Backup cam, Dash cam, Heated seats, HI-pass",
-      "category": "hyundai",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202612/7252c38d850120772467fc00040cf784.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/f2e6b424b6b675566d93cd10c53f9900.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/0a9ba2406c382282c8ab85a666a7148e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/7b587ec3e325e48b01222f245e428786.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/f6f18c9ef461e1ff575c5dc404e2d963.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/f430f5eeda371ec89a295ba947142cb2.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/2276fddc799c524b4d4add1d8f117fe5.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/b621d40d72c45ba5a40b72860eeeb664.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/3498aa9ed78ad0170e87ad159a8edde3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/8fe87360396ee175fc8af723ee1903db.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/dde9969e1689e1214f75c86a7eee2603.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/3327a6e17401ea1f92147fca729d1a21.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/fbc1bbaa1caa59356702c988dda51e5f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202612/493eedf9a77233fe2df04fe80784b6bd.jpg"
       ]
     },
     {
