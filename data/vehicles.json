@@ -1,7 +1,32 @@
 {
-  "updated": "2026-12-31T21:15:18+00:00",
+  "updated": "2027-01-01T05:26:04+00:00",
   "source": "https://www.gorillamotors.co.kr",
   "vehicles": [
+    {
+      "id": 5335,
+      "title": "LOW MILES! 2010 RENAULT SM3(35머6525)",
+      "url": "https://www.gorillamotors.co.kr/product/low-miles-2010-renault-sm335머6525/5335/category/55/display/1/",
+      "image": "https://www.gorillamotors.co.kr/web/product/medium/202701/36e6ea1875cf3a4d5015f7cc22268869.jpg",
+      "price": "$2,300",
+      "engine": "4 CYLINDER",
+      "miles": "44000",
+      "transmission": "AUTO",
+      "options": "Backup cam, Heated seats",
+      "category": "renault-samsung",
+      "images": [
+        "https://www.gorillamotors.co.kr/web/product/big/202701/8f155ba9dde9567be3441b8b8f9b26cb.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202701/6d7620661125f2edee3bb7db6e42a8fb.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202701/983c924508ca4259f47ca834729d5e77.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202701/1d8798f11268ca1883ef5a073a0f7695.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202701/887c51f4d6400ed5441040696863f26f.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202701/1e4f0e1d926bfec8a5279839319ee073.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202701/2a4dfa79d47a3e43e332be69a35cfced.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202701/8c2e3994133a1dc5ccd1c2c5d86b6e6f.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202701/ab8bbaf47644a506b6ccc9d5648dc231.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202701/679757fb375e997bed1b067c16e0d111.jpg",
+        "https://www.gorillamotors.co.kr/web/product/extra/big/202701/71a2ce54dd38592be4de1a1da930c311.jpg"
+      ]
+    },
     {
       "id": 5334,
       "title": "2015 KGM REXTON W 4x4 / 7 SEATER (29노20109)",
@@ -1767,34 +1792,6 @@
       ]
     },
     {
-      "id": 5223,
-      "title": "2013 KIA K7 2.4 GDI PRESTIGE (66마5558)",
-      "url": "https://www.gorillamotors.co.kr/product/2013-kia-k7-24-gdi-prestige-66마5558/5223/category/52/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202610/9229e4dd07b528bc8c6acaae4229ed1f.png",
-      "price": "$4,900",
-      "engine": "4 CYLINDER",
-      "miles": "67000",
-      "transmission": "AUTO",
-      "options": "PUSH BUTTON START,ACTUNE AUIDO",
-      "category": "kia",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/e5367126b9667b4fb92ff6ff8ee55106.png",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/68d81f2e697e00597994101c173316ee.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/3620d74546da4e32b890528057c4c68f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/dd616f21d2f330885d0112c871318811.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/26c175c83ef381a1a97bcef62183e863.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/c0cf8ca7cddf2b7a7d3ac0f1c08dee7a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/038394a3e8e68090778a031f1cb6f90a.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/5d12f227973cc0b132625241db999bf9.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/93784ab11946d1414e37045f771d2ec1.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/94bd6d37bd583fec49c00ed7d6cd4130.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/d1786ee98c04474a672f5f50ee27b941.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/5606beabe4b587da336fa9a8e6eb4aeb.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/e8b21de411980889d564186b3d933164.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/8dfde6a1fca9cf3ba8cd244875e13a2a.jpg"
-      ]
-    },
-    {
       "id": 5222,
       "title": "2010 INFINITI M35(186우4548)",
       "url": "https://www.gorillamotors.co.kr/product/2010-infiniti-m35186우4548/5222/category/62/display/1/",
@@ -1925,34 +1922,6 @@
         "https://www.gorillamotors.co.kr/web/product/extra/big/202610/9b305cffa8b2f063a9cec9d39a7f675e.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202610/e12cb9ddfef19ef361fe325afd62a3e7.jpg",
         "https://www.gorillamotors.co.kr/web/product/extra/big/202610/b17af4884fb9e954ad01a0f31ef4e930.jpg"
-      ]
-    },
-    {
-      "id": 5206,
-      "title": "2012 HYUNDAI VELOSTER 1.6 (6- SPEED MANUAL TRANSMISSION) (30보6658)",
-      "url": "https://www.gorillamotors.co.kr/product/2012-hyundai-veloster-16-6-speed-manual-transmission-30보6658/5206/category/51/display/1/",
-      "image": "https://www.gorillamotors.co.kr/web/product/medium/202610/7ae9cc7984fc6252937af26e17acf56e.jpg",
-      "price": "$4,900",
-      "engine": "4 CYLINDER",
-      "miles": "50000",
-      "transmission": "MANUAL",
-      "options": "ONE OWNER / NO ACCIDENT / LOW MILES",
-      "category": "hyundai",
-      "images": [
-        "https://www.gorillamotors.co.kr/web/product/big/202610/56d3976e3bc05046ca79b11bd16d7af3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/dd14662e26e0b7d16a274926034fa11e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/38464f2743b1b99fbcfba7f873ce388e.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/409c78a9e98a0c6cd99eaf26f2934f3f.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/b67245c4136c1479b4e4b512e90c5c65.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/d865179c049d1ae3075b24d44706e8c3.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/b1149da2108a8f5943665fe460263ca4.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/e4e53d20786547514dcad04089815865.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/052c0813f009c303900595c7364a98a7.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/027f78c1a08070a369a65af0d99ca3d0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/7e4bc92c8220792971d37b70fd5d3a8d.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/6cf1d373cdaff0430b4f61dd1c6453dc.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/4d14e3bec0e98a81bc9713fe697c83a0.jpg",
-        "https://www.gorillamotors.co.kr/web/product/extra/big/202610/459dafcf045e172fe3c41a77c9944531.jpg"
       ]
     },
     {
